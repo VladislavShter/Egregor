@@ -37,7 +37,7 @@ Egregor flips the table:
 
 ## 🚀 What Egregor Actually Is
 
-Egregor is a **desktop application** that orchestrates **up to 10 frontier AI models simultaneously** — Claude Opus 4.7, Gemini 3 Pro, GPT-4.1, Grok 4, DeepSeek R1, Qwen3 Coder, Llama 4, Mistral, and any custom OpenRouter model — into a structured collaborative system called the **Consilium**.
+Egregor is a **desktop application** that orchestrates **up to 40+ frontier AI models simultaneously** — Claude Opus 4.7, Gemini 3 Pro, GPT-4.1, Grok 4, DeepSeek R1, Qwen3 Coder, Llama 4, Mistral, and any custom OpenRouter model — into a structured collaborative system called the **Consilium**.
 
 Instead of asking one AI and hoping, you get a **team of specialized AI experts** with defined roles, attacking your problem from every angle, debating each other, finding flaws nobody else catches, and synthesizing answers no single model could produce alone.
 
